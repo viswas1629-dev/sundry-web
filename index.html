@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sun Dry Wash Laundry offers professional washing, ironing and dry-cleaning services with convenient WhatsApp booking, pickup and delivery.">
+  <meta name="theme-color" content="#14B8A6">
+  <title>Sun Dry Wash Laundry | Fresh Clothes. Less Hassle.</title>
+
+  <link rel="icon" type="image/png" href="assets/images/sundry-favicon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    /* Small critical styles so the page still feels polished before style.css loads. */
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: #fffdf8; }
+  </style>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <a class="brand" href="#home" aria-label="Sun Dry Wash Laundry home">
+        <span class="brand-mark" aria-hidden="true">
+            <img src="assets/images/sundry-favicon.png" alt="Sun Dry Wash logo">
+        </span>
+        <span>
+          <strong>Sun Dry Wash</strong>
+          <small>Laundry Care</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#process">How It Works</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-whatsapp js-whatsapp" href="#" data-message="Hi, I would like to know more about your laundry services.">
+          <span>WhatsApp</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.7a8.4 8.4 0 0 1-12.4 7.4L4 20l.9-3.9A8.4 8.4 0 1 1 20.5 11.7Z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.2 8.1c.2-.4.5-.5.8-.5h.6c.2 0 .4.1.5.4l.7 1.7c.1.2.1.4-.1.6l-.6.7c.6 1.2 1.5 2.1 2.7 2.7l.7-.6c.2-.2.4-.2.6-.1l1.7.7c.3.1.4.3.4.5v.6c0 .3-.1.6-.5.8-.5.3-1.1.4-1.6.2-2.2-.7-4.8-3.3-5.5-5.5-.2-.5-.1-1.1.2-1.6Z" fill="currentColor"/></svg>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero section" id="home">
+      <div class="hero-blur hero-blur-one"></div>
+      <div class="hero-blur hero-blur-two"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> Fresh care, right to your doorstep</div>
+          <h1>Fresh clothes.<br><em>Less hassle.</em></h1>
+          <p class="hero-text">
+            Professional washing, ironing and dry-cleaning care with simple WhatsApp booking,
+            convenient pickup and reliable delivery.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary js-whatsapp" href="#" data-message="Hi, I would like to know more about your laundry services and pickup availability.">
+              Book via WhatsApp <span>↗</span>
+            </a>
+            <a class="btn btn-secondary" href="#services">Explore services <span>↓</span></a>
+          </div>
+
+          <div class="trust-row">
+            <div><span class="trust-icon aqua">✓</span><span>Careful handling</span></div>
+            <div><span class="trust-icon coral">✓</span><span>Doorstep pickup</span></div>
+            <div><span class="trust-icon yellow">✓</span><span>Easy WhatsApp booking</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal reveal-delay">
+          <div class="sun-shape"></div>
+          <div class="hero-card hero-card-main">
+            <img src="assets/images/sundry-banner.jpg" alt="Sun Dry Wash Laundry Shop Banner" class="hero-banner-img">
+          </div>
+          <div class="float-note note-one"><span>✦</span> Fabric-friendly</div>
+          <div class="float-note note-two"><span>↗</span> Easy Booking</div>
+          <div class="hero-blob">laundry<br>made easy</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <span class="section-kicker">OUR SERVICES</span>
+            <h2>Everything your clothes<br><span>need to feel new.</span></h2>
+          </div>
+          <p>From everyday washing to delicate garment care, we keep your clothes clean, fresh and ready to wear.</p>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card service-a reveal">
+            <div class="service-icon">01</div>
+            <h3>Wash & Fold</h3>
+            <p>Thorough everyday cleaning, neatly folded and ready for your wardrobe.</p>
+            <button class="text-link js-service-whatsapp" type="button" data-service="Wash & Fold">Ask about this <span>↗</span></button>
+          </article>
+
+          <article class="service-card service-b reveal reveal-delay-1">
+            <div class="service-icon">02</div>
+            <h3>Wash & Iron</h3>
+            <p>Clean, pressed and presentable clothes without the extra effort at home.</p>
+            <button class="text-link js-service-whatsapp" type="button" data-service="Wash & Iron">Ask about this <span>↗</span></button>
+          </article>
+
+          <article class="service-card service-c reveal reveal-delay-2">
+            <div class="service-icon">03</div>
+            <h3>Dry Cleaning</h3>
+            <p>Specialized care for garments that need a gentler professional touch.</p>
+            <button class="text-link js-service-whatsapp" type="button" data-service="Dry Cleaning">Ask about this <span>↗</span></button>
+          </article>
+
+          <article class="service-card service-d reveal reveal-delay-3">
+            <div class="service-icon">04</div>
+            <h3>Steam Ironing</h3>
+            <p>Fresh-looking garments with crisp finishing and careful fabric handling.</p>
+            <button class="text-link js-service-whatsapp" type="button" data-service="Steam Ironing">Ask about this <span>↗</span></button>
+          </article>
+
+          <article class="service-card service-e reveal">
+            <div class="service-icon">05</div>
+            <h3>Shoe Cleaning</h3>
+            <p>Give your everyday footwear a cleaner, fresher look.</p>
+            <button class="text-link js-service-whatsapp" type="button" data-service="Shoe Cleaning">Ask about this <span>↗</span></button>
+          </article>
+
+          <article class="service-card service-f reveal reveal-delay-1">
+            <div class="service-icon">06</div>
+            <h3>Sofa & Carpet</h3>
+            <p>Freshen up fabric surfaces with professional cleaning support.</p>
+            <button class="text-link js-service-whatsapp" type="button" data-service="Sofa & Carpet Cleaning">Ask about this <span>↗</span></button>
+          </article>
+
+          <article class="service-card service-g reveal reveal-delay-2">
+            <div class="service-icon">07</div>
+            <h3>Delicate Care</h3>
+            <p>Special attention for sarees, delicate fabrics and garments that need extra care.</p>
+            <button class="text-link js-service-whatsapp" type="button" data-service="Saree / Delicate Care">Ask about this <span>↗</span></button>
+          </article>
+
+          <article class="service-card service-h reveal reveal-delay-3">
+            <div class="service-icon">08</div>
+            <h3>Stain Removal</h3>
+            <p>Targeted treatment for stubborn marks, depending on fabric and stain type.</p>
+            <button class="text-link js-service-whatsapp" type="button" data-service="Stain Removal">Ask about this <span>↗</span></button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="section pricing-section" id="pricing">
+      <div class="container pricing-grid">
+        <div class="pricing-intro reveal">
+          <span class="section-kicker">SIMPLE PRICING</span>
+          <h2>Know the price.<br><span>Then book with ease.</span></h2>
+          <p>Clear starting prices make it easy to understand our services. For special garments or larger items, message us for an exact quote.</p>
+          <a class="btn btn-dark js-whatsapp" href="#" data-message="Hi, I would like to get a price quote for my clothes.">Get a price quote <span>↗</span></a>
+        </div>
+
+        <div class="price-card reveal reveal-delay">
+          <div class="price-top">
+            <span>POPULAR SERVICES</span>
+            <span class="price-badge">Starting prices</span>
+          </div>
+          <div class="price-row">
+            <div><strong>Wash & Fold</strong><small>Everyday clothing</small></div>
+            <b>₹60 <small>/ kg</small></b>
+          </div>
+          <div class="price-row">
+            <div><strong>Wash & Iron</strong><small>Clean + pressed</small></div>
+            <b>₹80 <small>/ kg</small></b>
+          </div>
+          <div class="price-row">
+            <div><strong>Dry Cleaning</strong><small>Special garment care</small></div>
+            <b>₹100 <small>/ piece</small></b>
+          </div>
+          <div class="price-row">
+            <div><strong>Ironing</strong><small>Pressing service</small></div>
+            <b>₹15 <small>/ piece</small></b>
+          </div>
+          <p class="price-note">Final pricing may vary depending on garment type and service requirements.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section process-section" id="process">
+      <div class="container">
+        <div class="center-heading reveal">
+          <span class="section-kicker">HOW IT WORKS</span>
+          <h2>Four simple steps.<br><span>Zero laundry stress.</span></h2>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-line" aria-hidden="true"></div>
+          <article class="process-step reveal">
+            <span class="step-number">01</span>
+            <div class="step-icon">💬</div>
+            <h3>Contact Us</h3>
+            <p>Message us on WhatsApp or call to arrange your laundry service.</p>
+          </article>
+          <article class="process-step reveal reveal-delay-1">
+            <span class="step-number">02</span>
+            <div class="step-icon">🧺</div>
+            <h3>Pickup</h3>
+            <p>We collect your clothes from the agreed location.</p>
+          </article>
+          <article class="process-step reveal reveal-delay-2">
+            <span class="step-number">03</span>
+            <div class="step-icon">✨</div>
+            <h3>We Clean</h3>
+            <p>Your clothes are cleaned according to the selected service.</p>
+          </article>
+          <article class="process-step reveal reveal-delay-3">
+            <span class="step-number">04</span>
+            <div class="step-icon">🚚</div>
+            <h3>Delivery</h3>
+            <p>Clean clothes are returned to you, fresh and ready to wear.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PICKUP DELIVERY -->
+    <section class="section pickup-section">
+      <div class="container">
+        <div class="pickup-panel reveal">
+          <div class="pickup-copy">
+            <span class="section-kicker">PICKUP & DELIVERY</span>
+            <h2>Laundry comes<br><span>to you.</span></h2>
+            <p>Don't have time to visit the laundry? Just send us a WhatsApp message, share your location and we'll coordinate the pickup.</p>
+            <a class="btn btn-white js-whatsapp" href="#" data-message="Hi, I would like to arrange a laundry pickup.">WhatsApp for Pickup <span>↗</span></a>
+          </div>
+
+          <div class="pickup-details">
+            <div class="detail-chip"><span>01</span><div><strong>Doorstep pickup</strong><small>Available in selected areas</small></div></div>
+            <div class="detail-chip"><span>02</span><div><strong>Professional cleaning</strong><small>Handled with care</small></div></div>
+            <div class="detail-chip"><span>03</span><div><strong>Doorstep delivery</strong><small>After cleaning is complete</small></div></div>
+            <div class="detail-chip"><span>04</span><div><strong>Easy coordination</strong><small>WhatsApp or phone</small></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-art reveal">
+          <div class="about-card about-card-back"></div>
+          <div class="about-card about-card-front">
+            <div class="about-photo">
+              <span class="photo-label">CARE BEHIND<br>EVERY CLEAN</span>
+              <div class="shirt-shape"></div>
+              <div class="sparkle sparkle-one">✦</div>
+              <div class="sparkle sparkle-two">✦</div>
+            </div>
+          </div>
+          <div class="about-stamp">FRESH<br>CARE<br>ALWAYS</div>
+        </div>
+
+        <div class="about-copy reveal reveal-delay">
+          <span class="section-kicker">ABOUT US</span>
+          <h2>Care behind<br><span>every clean.</span></h2>
+          <p>[ABOUT BUSINESS] is a local laundry service focused on reliable garment care, convenient pickup and a simple customer experience.</p>
+          <p>From everyday clothes to garments that need special attention, we aim to make laundry day easier while treating your clothes with care.</p>
+
+          <div class="about-highlights">
+            <div><span>✓</span><strong>Quality cleaning</strong></div>
+            <div><span>✓</span><strong>Careful handling</strong></div>
+            <div><span>✓</span><strong>Reliable service</strong></div>
+            <div><span>✓</span><strong>Convenient pickup</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT + LOCATION -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <span class="section-kicker">CONTACT & LOCATION</span>
+            <h2>Ready for fresher<br><span>clothes?</span></h2>
+          </div>
+          <p>Message us, call us or get directions to our laundry. Booking is handled directly through WhatsApp or phone.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card reveal">
+            <div class="contact-card-head">
+              <span class="mini-label">GET IN TOUCH</span>
+              <span class="contact-dot"></span>
+            </div>
+
+            <div class="contact-list">
+              <a class="contact-item" id="phoneLink" href="#">
+                <span class="contact-icon">☎</span>
+                <span><small>PHONE</small><strong id="phoneText">+91 98765 43210</strong></span>
+                <span class="arrow">↗</span>
+              </a>
+
+              <a class="contact-item js-whatsapp" href="#" data-message="Hi, I would like to know more about your laundry services.">
+                <span class="contact-icon whatsapp-icon">◉</span>
+                <span><small>WHATSAPP</small><strong id="whatsappText">+91 98765 43210</strong></span>
+                <span class="arrow">↗</span>
+              </a>
+
+              <div class="contact-item">
+                <span class="contact-icon">⌖</span>
+                <span><small>ADDRESS</small><strong id="addressText">[BUSINESS ADDRESS], [LOCATION]</strong></span>
+              </div>
+
+              <div class="contact-item">
+                <span class="contact-icon">◷</span>
+                <span><small>BUSINESS HOURS</small><strong id="hoursText">Mon – Sat · 8:00 AM – 8:00 PM</strong></span>
+              </div>
+            </div>
+
+            <div class="contact-actions">
+              <a class="btn btn-primary js-whatsapp" href="#" data-message="Hi, I would like to book a laundry pickup.">WhatsApp Us <span>↗</span></a>
+              <a class="btn btn-outline" id="directionsLink" href="#" target="_blank" rel="noopener">Get Directions <span>↗</span></a>
+            </div>
+          </div>
+
+          <div class="map-card reveal reveal-delay">
+            <div class="map-topbar">
+              <span><i></i> BUSINESS LOCATION</span>
+              <span>[LOCATION]</span>
+            </div>
+            <div class="map-wrap">
+              <iframe
+                id="mapFrame"
+                title="Laundry business location"
+                loading="lazy"
+                src="https://www.google.com/maps?q=Tenkasi%2C%20Tamil%20Nadu&output=embed">
+              </iframe>
+              <div class="map-overlay-card">
+                <span class="map-pin">⌖</span>
+                <div>
+                  <strong id="mapBusinessName">Sun Dry Wash Laundry</strong>
+                  <small id="mapLocation">[LOCATION]</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand">
+        <a class="brand brand-footer" href="#home">
+          <span class="brand-mark"><svg viewBox="0 0 32 32" fill="none"><path d="M8 11.5h16M10.5 8h11M7 15.5c0 6 4.1 9.5 9 9.5s9-3.5 9-9.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M12 18.5c1.7 1.8 3.1 2.7 4.4 2.7 1.6 0 2.8-.9 4.6-2.7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span>
+          <span><strong>Sun Dry Wash</strong><small>Laundry Care</small></span>
+        </a>
+        <p>Professional laundry care made simple — with convenient WhatsApp booking, pickup and delivery.</p>
+        <a class="footer-wa js-whatsapp" href="#" data-message="Hi, I would like to know more about your laundry services.">Chat on WhatsApp ↗</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#process">How It Works</a>
+        <a href="#about">About Us</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <a href="#services">Wash & Fold</a>
+        <a href="#services">Wash & Iron</a>
+        <a href="#services">Dry Cleaning</a>
+        <a href="#services">Delicate Care</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Visit / Call</h4>
+        <span id="footerAddress">[BUSINESS ADDRESS], [LOCATION]</span>
+        <span id="footerHours">Mon – Sat · 8:00 AM – 8:00 PM</span>
+        <a id="footerPhone" href="#">+91 98765 43210</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> Sun Dry Wash Laundry. All rights reserved.</span>
+      <span>Designed & Developed by <strong>[Developer Name]</strong></span>
+    </div>
+  </footer>
+
+  <div class="mobile-actions" aria-label="Quick actions">
+    <a id="mobileCall" href="#">Call</a>
+    <a class="mobile-wa js-whatsapp" href="#" data-message="Hi, I would like to book a laundry pickup.">WhatsApp</a>
+    <a id="mobileDirections" href="#" target="_blank" rel="noopener">Directions</a>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
